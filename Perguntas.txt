@@ -1,0 +1,102 @@
+-Desporto
+Nivel 1
+Quantos jogadores tem uma equipa de futebol em campo ?|9,10,11,15|11
+O que significa MMA ?|Mixed Martial Arts,Martial Mixed Attack,Modern Martial Association,Mixed Martial Association|Mixed Martial Arts
+Qual é o desporto mais popular do mundo ?|Basquetebol,Futebol,Voleibol,Hoquéi|Futebol
+Qual jogador tem mais golos oficiais na história do futebol ?|Pelé,Lionel Messi,Cristiano Ronaldo,David Beckham|Cristiano Ronaldo 
+Em que país foi inventado o basquetebol ?|Canadá,Portugal,Inglaterra,Estados Unidos|Estados Unidos
+Quantos jogadores tem uma equipa de andebol em campo ?|6,7,8,11|7
+Quantos jogadores tem uma equipa de voleibol ?|5,6,7,8|6
+Que desporto usa uma rede alta, mas a bola não pode tocar o chão ?|Voleibol,Ténis,Badminton,Baseibol|Voleibol
+Que clube português é conhecido como “Os Dragões” ?|SL Benfica,SP Sporting,FC Porto,Boavista FC|FC Porto
+Quem venceu o Mundial 2018?|Alemanha,Brasil,França,Argentina|França
+Nivel 2
+Que piloto de Fórmula 1 ganhou mais campeonatos ?|Michael Schumacher,Lewis Hamilton,Ayrton Senna,Max Verstappen|Lewis Hamilton
+Em que desporto compete o piloto Lewis Hamilton ?|Fórmula 1,MotoGP,Rali,Karts|Fórmula 1
+Qual é o jogador apelidado de “King James” ?|LeBron James,Stephen Curry,Kobe Bryant,Bill Russell|LeBron James
+O que significa a sigla NBA ?|National Basketball Association,North Basketball Alliance,National Boxing Association,National Basketball Alliance|National Basketball Association
+Em que desporto se usa o termo “knockout” ?|Boxe,Judo,Karaté,Taekwondo|Boxe
+Em que cidade será realizada a próxima edição dos Jogos Olímpicos(2028) ?|Los Angeles,Paris,Tóquio,Viena|Los Angeles
+Qual é o maior avançado da história da Champions League ?|Lionel Messi,Robert Lewandowski,Cristiano Ronaldo,Rafael Leão|Cristiano Ronaldo
+Quantos buracos tem um campo de golfe ?|9,18,27,28|18
+Quem é o atleta olímpico português mais medalhado em mundiais ?|Fernando Pimenta,Nélson Évora,Telma Monteiro,Simone Fragoso|Fernando Pimenta
+Em que desporto se joga com raquetes, mas a bola não toca no chão ?|Badminton,Ténis,Padel,Ténis de mesa|Badminton
+Nivel 3
+Quantos fusos horários tem a Rússia ?|9,10,11,12|11
+De quantos em quantos anos acontecem os Jogos Olímpicos ?|De 2 em 2 anos,De 4 em 4 anos,De 6 em 6 anos,De 8 em 8 anos|De 4 em 4 anos
+Qual é o país com mais medalhas olímpicas na história ?|China,Rússia,Estados Unidos,Ítalia|Estados Unidos
+Quem foi o atleta mais jovem a ganhar uma medalha olímpica ?|Simone Biles,Nadia Comaneci,Dimitrios Loundras,Fernando Pimenta|Dimitrios Loundras
+Quem é o maior campeão mundial de xadrez da história ?|Garry Kasparov,Magnus Carlsen,Bobby Fischer,Anatoly Karpov|Garry Kasparov
+Qual é o desporto de inverno que combina esqui cross-country e tiro ?|Biatlo,Curling,Snowboard,Skyboard|Biatlo
+Que tenista masculino venceu um Grand Slam sem perder um único set ?|Roger Federer,Rafael Nadal, Novak Djokovic,Fernando Pimenta|Rafael Nadal
+Quem é o jogador com mais triplos-duplos na história da NBA ?|LeBron James,Magic Johnson,Russell Westbrook,Stephen Curry|Russell Westbrook
+Quantas voltas tem o circuito de Mônaco na F1 ?|60,70,78,80|78
+Qual foi o primeiro país fora da Europa a sediar uma corrida de F1 ?|Argentina,Brasil,África do Sul,Portugal|Argentina
+-História
+Nivel 1
+Em que ano abriu o metropolitano de Londres ?|1663,1763,1863,1963|1863
+O que é que aconteceu a 20 de Julho de 1969 ?|Fim da Segunda Guerra,Ínicio da Segunda Guerra,Apollo 11 aterrou na lua,Criação da ONU|Apollo 11 aterrou na lua
+Quem descobriu o caminho marítimo para a Índia ?|Bartolomeu Dias,Vasco da Gama,Fernão de Magalhães,D.Afonso Henriques|Vasco da Gama
+Que navegador chegou ao Brasil em 1500 ?|Cristóvão Colombo,Pedro Álvares Cabral,Vasco da Gama,D.Carlos II|Pedro Álvares Cabral
+Quem provou que a Terra era redonda ao dar a volta ao mundo ?|Fernão de Magalhães,Nicolau Copérnico,Galileu Galilei,Nicolas Tesla|Fernão de Magalhães
+De que país era Cristóvão Colombo ?|Portugal,Itália,Espanha,Brasil|Itália
+Que ditador liderou a Alemanha durante a Segunda Guerra Mundial ?|Benito Mussolini,Adolf Hitler,Joseph Stalin,Winston Churchill|Adolf Hitler
+O que foi o Holocausto ?|Revolução comunista,O extermínio de judeus pelos nazis,Derrota alemã,A queda do muro de Berlim|O extermínio de judeus pelos nazis
+Em que ano terminou a Segunda Guerra Mundial ?|1940,1943,1945,1950|1945
+Que duas superpotências dominaram a Guerra Fria ?|EUA e China,URSS e China,Estados Unidos e União Soviética,Portugal e Espanha|Estados Unidos e União Soviética
+Nivel 2
+Que produto tornou o Brasil muito lucrativo para Portugal no século XVI ?|Ouro,Café,Açúcar,Canela|Açúcar
+O que foi o Tratado de Versalhes ?|Tratado de comércio,Acordo que puniu a Alemanha após a Primeira Guerra Mundial,Tratado colonial,A queda da cortina de ferro|Acordo que puniu a Alemanha após a Primeira Guerra Mundial
+Que sistema político foi criado em Atenas ?|Monarquia,Democracia,Oligarquia,Comunismo|Democracia
+Que cidade portuguesa foi reconquistada aos muçulmanos em 1147 ?|Lisboa,Porto,Coimbra,Setúbal|Lisboa
+O que foi a Revolução Industrial ?|Guerra na Europa,Período de grandes mudanças tecnológicas e fabrico em massa,Revolução religiosa,O grande milagre chines|Período de grandes mudanças tecnológicas e fabrico em massa
+Que invenção foi essencial para os transportes no século XIX ?|Telefone,Avião,Máquina a vapor,Máquina de escrita|Máquina a vapor
+Que guerra durou de 1914 a 1918 ?|Segunda Guerra Mundial,Guerra da Crimeia,Primeira Guerra Mundial,Guerra contra a Peste Negra|Primeira Guerra Mundial
+Em Portugal, o que foi a República Nova ?|Fase final da monarquia,Fase final da Primeira República,Ditadura militar,Revolução dos cravos|Fase final da Primeira República
+Que presidente da República foi assassinado em 1918 ?|Bernardino Machado,Sidónio Pais,Manuel de Arriaga,Salazar|Sidónio Pais
+Quem foi o presidente da Junta Militar após o 25 de Abril de 1974 ?|Ramalho Eanes,Francisco da Costa Gomes,General António de Spínola,Bernardino Machado|General António de Spínola
+Nivel 3
+Que império desapareceu após a Primeira Guerra Mundial?|Império Otomano,Império Austro-Húngaro,Império Russo,Império Austríaco|Império Austro-Húngaro
+Que país europeu foi o primeiro a abolir a escravatura?|França,Dinamarca,Reino Unido,Austria|Dinamarca
+Que rei português foi assassinado em 1908 no Regicídio?|D. Carlos I,D. Manuel II,D. Luís I,D.Carlos II|D. Carlos I
+Como se chamava o sistema político da Roma Antiga antes do Império?|Monarquia,República Romana,Senado Romano,Monarquia Romana|República Romana
+Que rainha foi decapitada durante a Revolução Francesa?|Maria Antonieta,Catarina da Rússia,Isabel I,D.Isabel II|Maria Antonieta
+Que país teve uma revolução chamada “Primavera dos Povos” em 1848?|Itália,Portugal,França,Vários|Vários
+Que tratado criou a Confederação Germânica em 1815?|Tratado de Paris,Congresso de Viena,Tratado de Utrecht,Congresso de Paris|Congresso de Viena
+Que filósofo iluminista inspirou diretamente as ideias da Revolução Francesa?|Rousseau,Montesquieu,Voltaire,Tesla|Rousseau
+Qual o nome do plano americano de ajuda à Europa após a Segunda Guerra Mundial?|Plano Marshall,Plano Truman,Plano Wilson,Plano Europeu|Plano Marshall
+Qual foi o tratado que criou oficialmente a União Europeia?|Tratado de Roma,Tratado de Lisboa,Tratado de Maastricht,Tratado de União Europeia|Tratado de Maastricht
+-Cinema
+Nivel 1
+Quem interpretou o personagem Jack em Titanic ?|Brad Pitt,Tom Cruise,Leonardo DiCaprio,Johnny Depp|Leonardo DiCaprio
+Qual é o nome do bruxo protagonista da franquia Harry Potter ?|Harry Potter,Ron Weasley,Draco Malfoy,Alvo Dumbledore|Harry Potter
+Que personagem verde da Marvel é conhecido por sua força ?|Groot,Hulk,Loki,Thor|Hulk
+Em que país foi criado o Oscar ?|Inglaterra,França,Estados Unidos,Itália|Estados Unidos
+Qual é o nome do peixe azul esquecido em Procurando Nemo ?|Marlin,Dory,Coral,Dora|Dory
+Que filme tem a frase icônica “Que a Força esteja com você” ?|Star Trek,Star Wars,Duna,Guardiões da Galáxia|Star Wars
+Quem é o diretor de Jurassic Park e E.T. ?|Steven Spielberg,James Cameron,George Lucas,Tim Burton|Steven Spielberg
+Qual é o nome do cowboy protagonista de Toy Story ?|Buzz,Woody,Andy,Jessie|Woody
+Em qual cidade se passa a maior parte de Homem‑Aranha (2002) ?|Los Angeles,Chicago,Nova York,Boston|Nova York
+Qual é o nome do leão em O Rei Leão ?|Mufasa,Scar,Simba,Kovu|Simba
+Nivel 2
+Que filme ganhou o Oscar de Melhor Filme em 2020 ?|1917,Parasita,Joker,A volta dos que nunca foram|Parasita
+Quem dirigiu A Origem e O Cavaleiro das Trevas ?|Zack Snyder,Christopher Nolan,J.J. Abrams,David Fincher|Christopher Nolan
+Que filme de terror de 1973 conta a história de uma garota possuída ?|Poltergeist,O Exorcista,Halloween,O Iluminado|O Exorcista
+Que atriz interpreta a Mulher‑Maravilha no Universo DC ?|Gal Gadot,Scarlett Johansson,Margot Robbie,Anne Hathaway|Gal Gadot
+Em que ano foi lançado o primeiro Vingadores ?|2010,2012,2014,2008|2012
+Qual é o verdadeiro nome de Joker interpretado por Joaquin Phoenix ?|Arthur White,Arthur Fleck,Jerome Valeska,Jack Napier|Arthur Fleck
+Em De Volta para o Futuro, qual é o nome do cientista excêntrico ?|Professor Z,Dr. Emmett Brown,Dr. Rick Sanchez,Professor Doc|Dr. Emmett Brown
+Quem venceu o Oscar de Melhor Ator por Clube de Compras Dallas ?|Leonardo DiCaprio,Matthew McConaughey,Christian Bale,Tom Hanks|Matthew McConaughey
+Que filme brasileiro ganhou o Urso de Ouro no Festival de Berlim em 2008 ?|Tropa de Elite,O Som ao Redor,Tropa de Elite 2,Sozinho em casa|Tropa de Elite
+Em que trilogia de filmes aparece o anel do poder ?|Percy Jackson,O Senhor dos Anéis,As Crônicas de Nárnia,Harry Potter|O Senhor dos Anéis
+Nivel 3
+Quem compôs a trilha sonora original de Star Wars ?|John Williams,Hans Zimmer,Ennio Morricone,Alan Silvestri|John Williams
+No filme "Cidadão Kane", qual é a última palavra dita pelo protagonista ?|Forever,Susan,Rosebud,Truth|Rosebud
+Qual foi o primeiro filme falado da história ?|O Cantor da Noite,Dançando na Chuva,O Cantor de Jazz,A Chegada do Trem|O Cantor de Jazz
+Quem ganhou o primeiro Oscar de Melhor Direção ?|Frank Borzage,Charlie Chaplin,D.W. Griffith,Victor Fleming|Frank Borzage
+Que diretor é conhecido por O Sétimo Selo e Persona ?|Federico Fellini,Ingmar Bergman,Andrei Tarkovsky,Michelangelo Antonioni|Ingmar Bergman
+Em que filme Akira Kurosawa inspirou Star Wars ?|Ran,Trono Manchado de Sangue,A Fortaleza Escondida,Yojimbo|A Fortaleza Escondida
+Qual é o nome do plano‑sequência de 1917 que simula uma única tomada ?|One Cut,One Shot,Single Take,Long Scene|One Shot
+Quem interpretou Hamlet numa versão cinematográfica de 1996 com 4 horas de duração ?|Laurence Olivier,Kenneth Branagh,Ian McKellen,Ralph Fiennes|Kenneth Branagh
+Qual é o nome do movimento cinematográfico francês que influenciou Truffaut e Godard ?|Nouvelle Vague,Expressionismo Francês,Realismo Poético,Neorrealismo|Nouvelle Vague
+Que atriz foi a primeira mulher a ganhar um Oscar honorário por sua carreira em direção ?|Kathryn Bigelow,Sofia Coppola,Lina Wertmüller,Agnès Varda|Lina Wertmüller
